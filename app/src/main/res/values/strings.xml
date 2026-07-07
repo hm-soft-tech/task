@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dwolla_Fintech_SandboxApi</string>
+    <string name="title_activity_main_etech">MainActivityETech</string>
+    <string name="title_activity_githubactivity">Githubactivity</string>
+</resources>
